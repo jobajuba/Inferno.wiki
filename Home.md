@@ -1,4 +1,4 @@
-Welcome to the Inferno Energy Drink wiki, the most refreshing and satisfying energy drink in the market.  
+# Welcome to the Inferno Energy Drink wiki, the most refreshing and satisfying energy drink in the market.  
 
 
 # Inferno Energy Drink
