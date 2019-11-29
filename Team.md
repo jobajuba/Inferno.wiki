@@ -6,6 +6,6 @@
 
 # Geomil  Stanchev - Developer/Designer
 
-# Azha Ahmed - Design/Artist
+# Azha Ahmed - Designer/Artist
 
 
