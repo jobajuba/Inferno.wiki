@@ -1,10 +1,10 @@
-# Saloum Jobe 
+# Saloum Jobe - Developer/Designer
 
-# Andrej Mihic
+# Andrej Mihic - Designer/Developer
 
-# Eivinas Zdanevicius
+# Eivinas Zdanevicius - Artist/Designer
 
-# Geomil  Stanchev
+# Geomil  Stanchev - Developer/Designer
 
 # Azha Ahmed
 
