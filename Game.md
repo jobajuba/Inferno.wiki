@@ -5,7 +5,7 @@ Inferno is a 3D Endless Runner game. The aim of the game is to promote the energ
 # How to play
 Description and Visual guides
 
-## The game will consist of 3 different separate environments that appear after a certain distance is reached.
+## The game will consist of 4 different separate environments that appear after a certain distance is reached.
 
 ## Obstacles: 
 
