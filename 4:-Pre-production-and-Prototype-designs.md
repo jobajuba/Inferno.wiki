@@ -22,27 +22,27 @@ After the low-fidelity prototypes, the design team produced the high fidelity pr
 
 ### Main Menu
 ![Main Menu](https://i.imgur.com/j83mhu7.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
 ## Hover effect for menu buttons
 ![Buttons Hover](https://i.imgur.com/SXOLJNJ.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
 ![Buttons Hover2](https://i.imgur.com/ctUY0z9.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
 ## Options Menu
 ![Options Menu](https://i.imgur.com/0kk2uN0.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
 ## Levels Screen
 ![Levels Screen](https://i.imgur.com/0HMI8Hk.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
 ## In-game
 ![In-game1](https://i.imgur.com/dx5PJ95.png)
 (High-fidelity prototype designed by Saloum) (Dialogue by Geomil) (Power-up by Andrej)
 
 ![In-game pause](https://i.imgur.com/Lgy7LZM.png)
-(Designer by Geomil)
+(Designed by Geomil)
 
