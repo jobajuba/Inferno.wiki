@@ -11,12 +11,12 @@ To promote a healthier lifestyle and prevent overuse of energy product, the char
 # Setting
 The game will have 4 levels with each having a different setting. The main idea of the game is that the main character is running from the Devil and trying to escape Hell. The first level will be set in hell, the second one - in a forest, the third one - a bridge leading to a city and the last level will be set inside the city. Depending on which level you play, except for the setting, the obstacles and so-called enemies will be different. They should represent obstacles in the way of the character with him running around them, jumping above them or slide below them.
 
-# Energy drink
+# Product Logo
 As the game is designed with the intend of promoting a product, the first task that the team started working on was to conceptualise the product. The logo was designed to stand out from current products in the market. 
 
 ![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/647424994023964683/wallpaper.png?width=718&height=599)
 (Designed by Andrej)
 
-# Product (Energy drink) prototype
+# Product prototype
 ![Inferno CAN](https://cdn.discordapp.com/attachments/629648157034151938/649959171948806144/canpng.png?)
 (Designed by Andrej)
