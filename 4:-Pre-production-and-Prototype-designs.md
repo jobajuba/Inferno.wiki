@@ -48,3 +48,14 @@ After the low-fidelity prototypes, the design team produced the high fidelity pr
 ![In-game pause](https://i.imgur.com/Lgy7LZM.png)
 (Designed by Geomil)
 
+## 3D Models
+![In-game pause](https://media.discordapp.net/attachments/629648157034151938/650734851670147102/unknown.png)
+(Modelled by Eivinas)
+
+![In-game pause](https://media.discordapp.net/attachments/629648157034151938/650734999590535178/unknown.png)
+(Modelled by Eivinas)
+
+![In-game pause](https://media.discordapp.net/attachments/629648157034151938/650735237193662494/unknown.png)
+(Modelled by Eivinas)
+
+
