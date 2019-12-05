@@ -1,12 +1,15 @@
 After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
 
 ![](https://i.gyazo.com/26df2fc0d6002264360e2f2ec14b12b0.jpg)
+(Designed by Evan)
+
 
 A number of sketches of the potential characters were drawn as well as a possible in-game look (low-fidelity prototype)
 ![Sketch1](https://cdn.discordapp.com/attachments/629648157034151938/644625440861847574/2019-11-14_060207-1.jpg)
 ![Sketch2](https://cdn.discordapp.com/attachments/629648157034151938/644625440861847571/2019-11-14_060207-4.jpg)
 ![Sketch3](https://cdn.discordapp.com/attachments/629648157034151938/644625441889583144/2019-11-14_074743-1.jpg)
 ![Sketch4](https://cdn.discordapp.com/attachments/629648157034151938/644625441310900234/2019-11-14_074743-3.jpg)
+(All sketches drawn by Evan)
 
 ***
 
@@ -29,3 +32,4 @@ Levels Screen
 In-game
 ![In-game1](https://i.imgur.com/dx5PJ95.png)
 ![In-game pause](https://i.imgur.com/Lgy7LZM.png)
+(All menu prototypes designed by Geomil, In-game screen designed by Saloum)
