@@ -17,6 +17,6 @@ As the game is designed with the intend of promoting a product, the first task t
 ![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/647424994023964683/wallpaper.png?width=718&height=599)
 (Designed by Andrej)
 
-After finding a can mock-up that was what the Inferno can would look like:
+# Product (Energy drink) prototype
 ![Inferno CAN](https://cdn.discordapp.com/attachments/629648157034151938/649959171948806144/canpng.png?)
 (Designed by Andrej)
