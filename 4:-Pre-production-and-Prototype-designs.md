@@ -2,7 +2,7 @@
 
 ## Moodboard
 ![](https://i.gyazo.com/26df2fc0d6002264360e2f2ec14b12b0.jpg)
-![Mood board](https://cdn.discordapp.com/attachments/629648157034151938/650491059977322512/Moodboadplease_read_over_it_and_make_sure_its_ok_with_you_guys_XD.pdf)
+![Mood board](https://media.discordapp.net/attachments/629648157034151938/652227157682028574/MOOD_BOARD.png?width=553&height=630)
 (Moodboard by Evan)
 
 ### A number of sketches of the potential characters were drawn as well as a possible in-game look (low-fidelity prototype)
