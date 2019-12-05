@@ -1,7 +1,6 @@
 # After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
 
 ## Moodboard
-![](https://i.gyazo.com/26df2fc0d6002264360e2f2ec14b12b0.jpg)
 ![Mood board](https://media.discordapp.net/attachments/629648157034151938/652227157682028574/MOOD_BOARD.png?width=553&height=630)
 (Moodboard by Evan)
 
