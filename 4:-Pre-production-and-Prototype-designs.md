@@ -1,6 +1,6 @@
-After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
+# After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
 
-# Moodboard
+## Moodboard
 ![](https://i.gyazo.com/26df2fc0d6002264360e2f2ec14b12b0.jpg)
 (Moodboard by Evan)
 
