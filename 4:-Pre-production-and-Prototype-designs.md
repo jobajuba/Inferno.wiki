@@ -39,10 +39,11 @@ After the low-fidelity prototypes, the design team produced the high fidelity pr
 ![Levels Screen](https://i.imgur.com/0HMI8Hk.png)
 (Designed by Geomil)
 
-## In-game
+## High-fidelity Prototype
 ![In-game1](https://i.imgur.com/dx5PJ95.png)
 (High-fidelity prototype designed by Saloum) (Dialogue by Geomil) (Power-up by Andrej)
 
+## Pause & Resume Menu
 ![In-game pause](https://i.imgur.com/Lgy7LZM.png)
 (Designed by Geomil)
 
