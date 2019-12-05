@@ -1,4 +1,4 @@
-# After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
+# The "Bootlegging" brainstorming method was was applied when creating the "Inferno" concept. Followed by the artists putting together a mood-board to highlight all the significant elements that would later come together to form theme for the game.
 
 ## Moodboard
 ![Mood board](https://media.discordapp.net/attachments/629648157034151938/652227157682028574/MOOD_BOARD.png?width=553&height=630)
