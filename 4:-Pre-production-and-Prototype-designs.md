@@ -58,4 +58,3 @@ After the low-fidelity prototypes, the design team produced the high fidelity pr
 ![In-game pause](https://media.discordapp.net/attachments/629648157034151938/650735237193662494/unknown.png)
 (Modelled by Eivinas)
 
-
