@@ -1,7 +1,8 @@
 After the team came up with the whole concept, the artists started doing a mood-board in order to portray the feel that the game should have.
 
+# Moodboard
 ![](https://i.gyazo.com/26df2fc0d6002264360e2f2ec14b12b0.jpg)
-(Designed by Evan)
+(Moodboard by Evan)
 
 ### A number of sketches of the potential characters were drawn as well as a possible in-game look (low-fidelity prototype)
 ![Sketch1](https://cdn.discordapp.com/attachments/629648157034151938/644625440861847574/2019-11-14_060207-1.jpg)
