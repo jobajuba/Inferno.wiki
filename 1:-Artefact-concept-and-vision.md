@@ -7,7 +7,7 @@ The game will have 4 levels with each having a different setting. The main idea 
 # Energy drink
 As the game is supposed to promote a fictional energy drink, the first task that the team started working on was to conceptualise the potential energy drink. After researching similar drinks, this was the developed logo:
 
-![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/647424994023964683/wallpaper.png?width=718&height=599)
+![Inferno LOGO](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/s960x960/42518867_10205156794516207_1264700961947910144_o.jpg?_nc_cat=108&_nc_ohc=CbqkWn9YjvUAQlfK9ZFMSe4n9d4oG_RAHS2AyWsPOUoVbtnTBRqmOL98w&_nc_ht=scontent-lht6-1.xx&oh=8a056be6820bf1d89d24de9832561477&oe=5E7829A7)
 (Designed by Andrej)
 
 After finding a can mock-up that was what the Inferno can would look like:
