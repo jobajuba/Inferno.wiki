@@ -8,8 +8,8 @@ Inferno is a 3D Endless Runner game. The aim of the game is to promote the energ
 ### The game will consist of 4 different separate environments that appear after a certain distance is reached.
 
 ## Obstacles: 
-![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/652214001786290176/Obstacles.jpg?width=1120&height=630)
+![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/652214001786290176/Obstacles.jpg?width=1120&height=630) Saloum Jobe
 
 ##Power-ups
-![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/652214006840426497/Power_ups.jpg?width=1120&height=630)
+![Inferno LOGO](https://media.discordapp.net/attachments/629648157034151938/652214006840426497/Power_ups.jpg?width=1120&height=630) Saloum Jobe
 
