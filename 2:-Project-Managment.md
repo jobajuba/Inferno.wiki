@@ -8,7 +8,7 @@ The design planning has been carried out by the designers, artists and developer
 The visual communication planning will be carried out by the designers and artists. This aspect includes developing the story board, various visual elements for the game and the cutscenes.
 
 # Sound Design
-Sound design will be carried out by the designers. This aspect will entail adding sound effects to running, jumping and sliding and other actions within the digital media product. Furthermore, there will be background music in different stages of the game including intro and outro.
+Sound design will be carried out by the designers and the engineer. This aspect will entail adding sound effects to running, jumping and sliding and other actions within the digital media product. Furthermore, there will be background music in different stages of the game including intro and outro.
 
 # Creative Art
 The art was carried out by the artists within the group. This process entailed sketching and digitising different low and high-fidelity artefacts. This included storyboarding, creating the mood boards and creating concept art.
