@@ -6,13 +6,15 @@ After the team came up with the whole concept, the artists started doing a mood-
 
 A number of sketches of the potential characters were drawn as well as a possible in-game look (low-fidelity prototype)
 ![Sketch1](https://cdn.discordapp.com/attachments/629648157034151938/644625440861847574/2019-11-14_060207-1.jpg)
+(Sketch by Evan)
 ![Sketch2](https://cdn.discordapp.com/attachments/629648157034151938/644625440861847571/2019-11-14_060207-4.jpg)
+(Sketch by Evan)
 ![Sketch3](https://cdn.discordapp.com/attachments/629648157034151938/644625441889583144/2019-11-14_074743-1.jpg)
+(Sketch by Evan)
 ![Sketch4](https://cdn.discordapp.com/attachments/629648157034151938/644625441310900234/2019-11-14_074743-3.jpg)
-(All sketches drawn by Evan)
+(Sketch by Evan)
 
 ***
-
 
 After the low-fidelity prototypes, the design team produced the high fidelity prototype.
 
