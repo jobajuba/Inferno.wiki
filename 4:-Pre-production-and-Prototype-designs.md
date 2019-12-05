@@ -32,7 +32,7 @@ Levels Screen
 (Designer by Geomil)
 ## In-game
 ![In-game1](https://i.imgur.com/dx5PJ95.png)
-(Designer by Geomil)
+(High-fidelity prototype designed by Saloum) (Dialogue by Geomil) (Power-up by Andrej)
 ![In-game pause](https://i.imgur.com/Lgy7LZM.png)
 (Designer by Geomil)
 
