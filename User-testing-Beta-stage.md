@@ -1,7 +1,5 @@
 
-![](https://https://imgur.com/VEpsxEJ.png)
-
-![](https://https://imgur.com/ozCIIdW.png)
-
-![](https://https://imgur.com/bn86SqB.png)
+![](https://imgur.com/VEpsxEJ.png)
+![](https://imgur.com/ozCIIdW.png)
+![](https://imgur.com/bn86SqB.png)
 
